@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo da Forca</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Jogo da Forca</h1>
+        
+        <div class="game-container">
+            <div class="hangman-container">
+                <div class="hangman">
+                    <div class="scaffold">
+                        <div class="base"></div>
+                        <div class="pole"></div>
+                        <div class="beam"></div>
+                        <div class="rope"></div>
+                    </div>
+                    <div class="body-part head"></div>
+                    <div class="body-part torso"></div>
+                    <div class="body-part left-arm"></div>
+                    <div class="body-part right-arm"></div>
+                    <div class="body-part left-leg"></div>
+                    <div class="body-part right-leg"></div>
+                </div>
+            </div>
+
+            <div class="game-info">
+                <div class="word-display" id="wordDisplay"></div>
+                
+                <div class="keyboard" id="keyboard">
+                    <!-- Teclado será gerado via JavaScript -->
+                </div>
+                
+                <div class="game-stats">
+                    <div class="attempts">Tentativas restantes: <span id="remainingAttempts">6</span></div>
+                    <div class="used-letters">Letras usadas: <span id="usedLetters"></span></div>
+                </div>
+                
+                <div class="game-controls">
+                    <button id="newGameBtn" class="btn">Novo Jogo</button>
+                    <button id="hintBtn" class="btn hint">Dica</button>
+                </div>
+                
+                <div id="message" class="message"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
